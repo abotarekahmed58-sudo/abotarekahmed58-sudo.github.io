@@ -1,0 +1,50 @@
+(function () {var it_id=1853651;var html="<div id=\"CPABUILD_MODAL\">\r\n    <div id=\"CPABUILDMODALCONTENT\">\r\n        <div id=\"CPABUILDMODALHEADER\">\r\n            <div id=\"CPABUILDMODALTITLE\"><\/div> <\/div>\r\n        <div id=\"CPABUILDMODALBODY\">\r\n            <iframe id=\"CPABUILDOFFERS\" style=\"overflow:hidden;\" src=\"\"><\/iframe>\r\n        <\/div>\r\n        <div id=\"CPABUILDMODALFOOTER\">\r\n            <p id=\"CPABUILDMODALFOOTERTEXT\"><\/p>\r\n        <\/div>\r\n    <\/div>\r\n<\/div>\r\n";var css="\/content_lockers\/PrimeApps\/css.css";var cssDIR="PrimeApps";var defaultSettings={"%custom_settings%":{"title":"Custom Settings (From Builder Tool)","default":"{}","type":"html","small":"Click Save & Preview Below to start building this locker.","custom_filter":true},"number_offers":{"title":"Number of Offers","default":4,"type":"number","small":"Max of 5 offers."},"number_offers_required":{"title":"Offers Required","default":1,"type":"number","small":"Offers required for unlock."},"payout_required":{"title":"Payout Required (Cents)","default":1,"type":"number","small":"Payout required (in cents). 500 = $5.00"},"animation":{"title":"Entrance Animation","default":"CPABUILD_fadeIn","type":"select","options":{"Drop From Top":"CPABUILD_animateTop","Fade In":"CPABUILD_fadeIn","Slide From Right":"CPABUILD_slideRight","Slide Up":"CPABUILD_slideUp","Slide From Right (3D)":"CPABUILD_slideFall","Spin In":"CPABUILD_spinIn"}},"animation_duration":{"title":"Animation Duration (ms)","default":"600","type":"number","small":"1000ms = 1 second"},"onClose":{"title":"On Offer Complete","default":"redirect","type":"select","options":{"Close Locker":"close_locker","Redirect to URL":"redirect"}},"onCloseURL":{"title":"Redirect URL","default":"http:\/\/cpabuild.com\/public\/redirect.php?lead_id=%lead_id%","type":"text","small":"The URL the visitor will hit after completing an offer. Only enabled if option above is set to redirect."},"disable_right_click":{"title":"Disable Right Click","default":"0","type":"toggle","small":"Right click will be disabled for the entire page."},"escape_key_close":{"title":"Escape Key Close","default":"0","type":"toggle","small":"If enabled, user can exit content locker with escape key."}};var userSettings={"%custom_settings%":"{\"css\":{\"pc\":{\"body\":{\"background\":{\"color\":\"#ffffff\",\"horizontal\":\"left\",\"image\":\"\",\"size\":\"cover\",\"vertical\":\"top\"}},\"body-human-verification\":{\"background\":{\"color\":\"#fbfbfb\",\"horizontal\":\"left\",\"image\":\"\",\"size\":\"cover\",\"vertical\":\"top\"},\"background-hover\":{\"color\":\"#000000\",\"horizontal\":\"left\",\"image\":\"\",\"size\":\"cover\",\"vertical\":\"top\"},\"border-radius\":\"4\",\"border-color\":\"#b9b9b9\",\"border-color-hover\":\"#b9b9b9\",\"border-width\":\"1\",\"font-color\":\"#9c9c9c\",\"font-color-hover\":\"#565656\",\"font-size\":\"14\",\"font-weight\":\"normal\",\"margin-bottom\":\"79\",\"margin-top\":\"84\",\"padding-top\":\"8\",\"padding-bottom\":\"8\"},\"body-offers\":{\"text-bottom-align\":\"center\",\"text-bottom-color\":\"#e31c1c\",\"text-bottom-padding-bottom\":\"22\",\"text-bottom-padding-top\":\"18\",\"text-bottom-shadow\":\"transparent\",\"text-bottom-size\":\"13\",\"text-bottom-weight\":\"bold\",\"text-top-align\":\"center\",\"text-top-color\":\"#545454\",\"text-top-padding-bottom\":\"20\",\"text-top-padding-top\":\"12\",\"text-top-shadow\":\"transparent\",\"text-top-size\":\"23\",\"text-top-weight\":\"bold\"},\"body-offers-list\":{\"align\":\"center\",\"background\":{\"color\":\"#3b668c\",\"horizontal\":\"left\",\"image\":\"\",\"size\":\"cover\",\"vertical\":\"top\"},\"background-hover\":{\"color\":\"#6bb0ff\",\"horizontal\":\"left\",\"image\":\"\",\"size\":\"cover\",\"vertical\":\"top\"},\"border-color\":\"#000000\",\"border-radius\":\"15\",\"border-width\":\"1\",\"font-color\":\"#ffffff\",\"font-color-hover\":\"#000000\",\"font-size\":\"13\",\"font-weight\":\"bold\",\"margin-bottom\":\"5\",\"margin-top\":\"0\",\"padding-bottom\":\"10\",\"padding-top\":\"13\",\"text-align\":\"center\",\"width\":\"95\"},\"header\":{\"background\":{\"color\":\"#ffffff\",\"horizontal\":\"left\",\"image\":\"https:\/\/d13pxqgp3ixdbh.cloudfront.net\/uploads\/1621594616ef46f820007b31d8d5c5c0ee2901d680.jpg\",\"size\":\"cover\",\"vertical\":\"top\"},\"border-color\":\"#ffffff\",\"border-width\":\"0\",\"border-box-shadow\":\"transparent\",\"display\":\"block\",\"font-align\":\"center\",\"font-color\":\"#ebebeb\",\"font-size\":\"17\",\"font-weight\":\"normal\",\"padding-bottom\":\"0\",\"padding-top\":\"105\"},\"footer\":{\"background\":{\"color\":\"#ffffff\",\"horizontal\":\"left\",\"image\":\"\",\"size\":\"cover\",\"vertical\":\"top\"},\"border-color\":\"#ffffff\",\"border-width\":\"1\",\"border-box-shadow\":\"#d1d1d1\",\"display\":\"none\",\"font-align\":\"center\",\"font-color\":\"#5f5f5f\",\"font-size\":\"10\",\"font-weight\":\"normal\",\"padding-bottom\":\"11\",\"padding-top\":\"13\"},\"locker\":{\"border-radius\":\"2\",\"box-shadow\":\"#292929\",\"font\":\"Montserrat\",\"width\":\"600\"},\"page\":{\"background\":{\"color\":\"#464141\",\"horizontal\":\"left\",\"image\":\"\",\"size\":\"cover\",\"vertical\":\"top\"},\"opacity\":\"65\"}},\"phone\":{\"body\":{},\"body-human-verification\":{\"border-radius\":\"4\",\"border-width\":\"1\",\"font-size\":\"11\",\"font-weight\":\"normal\",\"margin-bottom\":\"57\",\"margin-top\":\"60\",\"padding-top\":\"8\",\"padding-bottom\":\"8\"},\"body-offers\":{\"text-bottom-padding-bottom\":\"19\",\"text-bottom-padding-top\":\"12\",\"text-bottom-size\":\"11\",\"text-bottom-weight\":\"normal\",\"text-top-padding-bottom\":\"27\",\"text-top-padding-top\":\"9\",\"text-top-size\":\"17\",\"text-top-weight\":\"normal\"},\"body-offers-list\":{\"border-width\":\"1\",\"font-size\":\"12\",\"font-weight\":\"normal\",\"margin-bottom\":\"6\",\"margin-top\":\"0\",\"padding-bottom\":\"12\",\"padding-top\":\"12\",\"width\":\"95\"},\"header\":{\"border-width\":\"1\",\"font-size\":\"13\",\"font-weight\":\"normal\",\"padding-bottom\":\"10\",\"padding-top\":\"13\"},\"footer\":{\"border-width\":\"1\",\"font-size\":\"9\",\"font-weight\":\"normal\",\"padding-bottom\":\"8\",\"padding-top\":\"5\"},\"locker\":{},\"page\":{}}},\"css-custom\":\"#my-locker #my-locker-top span img {\\n   \\n    \/* CHANGE YOUR HEADER IMAGE *\/\\n    background: url('') center center no-repeat;\\n\\n    \/* CHANGE YOUR HEIGHT & WIDTH *\/\\n    height: 90px;\\n    width: 170px;\\n\\n\\n    background-size: contain;\\n    margin-top: 10px;\\n}\\n\\n#my-locker .my-locker-body-text-top font {\\n    \/* CHANGE YOUR FONT COLOR *\/\\n    color: #2566BF;\\n}\\n\\nbody.mobile #my-locker #my-locker-top span img {\\n    height: 65px;\\n    margin-top: 25px;\\n}\\n\\n\",\"google\":{\"analytics-tracking-id\":\"\",\"event-tracking\":\"disabled\",\"translate\":\"enabled\"},\"instructions\":\"\",\"javascript-custom\":\"\",\"offers\":{\"display\":\"2\",\"min-offers\":\"2\",\"min-payout\":\"1\",\"on-complete\":\"close\",\"redirect-url\":\"\",\"show-tooltips\":\"disabled\"},\"other\":{\"alert-before-leaving\":\"disabled\",\"disable-right-click\":\"enabled\",\"esc-key-close\":\"disabled\",\"human-verification\":\"disabled\"},\"text\":{\"header\":\"<img src=\\\"https:\/\/bucket.cpabuild.com\/uploads\/150239716296f2bed56b3c165587507937bc4107e0.png\\\" \/>\",\"human-verification\":\"Verify Through Survey\",\"body-top\":\"\u0645\u0631\u062d\u0628\u0627 \u0628\u0643 \u0641\u064a \u0647\u0630\u0627\u064a\u0627 \u0641\u0631\u064a \u0641\u0627\u064a\u0631 \u060c \u0642\u0645  \u0628\u0625\u0643\u0645\u0627\u0644 \u0639\u0631\u0636 \u0648\u0627\u062d\u062f \u0645\u0646 \u0628\u064a\u0646 \u0627\u0644\u0639\u0631\u0648\u0636 \u0623\u062f\u0646\u0627\u0647 \u0644\u0646\u062a\u062d\u0642\u0642 \u0623\u0646\u0643  \u0644\u0633\u062a \u0631\u0648\u0628\u0648\u062a \u0628\u0639\u062f\u0647\u0627 \u0645\u0628\u0627\u0634\u0631\u0629    \u0633\u062a\u0635\u0644\u0643 \u0647\u0630\u064a\u062a\u0643\",\"body-bottom\":\"%dots%\u0641\u064a \u0627\u0646\u062a\u0638\u0627\u0631 \u0627\u0644\u062a\u062d\u0642\u0642\",\"footer\":\"All trademarks are property of their respective owners.\"}}","number_offers":2,"number_offers_required":2,"payout_required":1,"animation":"CPABUILD_fadeIn","animation_duration":600,"onClose":"close_locker","onCloseURL":"","disable_right_click":1,"escape_key_close":0};var dmcaRemoved=0;cpaBuildExecuteWithBody();
+function cpaBuildExecuteWithBody(){
+    if(typeof document.getElementsByTagName("body")[0]=="undefined"){
+        setTimeout(cpaBuildExecuteWithBody,1);
+        return;
+    }
+    if(dmcaRemoved === 1){
+        document.getElementsByTagName("body")[0].innerHTML="DMCA Removed";
+        document.getElementsByTagName("body")[0].style.background="#fff";
+        return;
+    }
+    //Specific CSS
+    CPABUILDContentLocker.setTemplateCSSDir(cssDIR);
+
+    var specificCSSID="CPABUILDSPECIFICSTYLE";
+    var currentCSSEl=document.getElementById(specificCSSID);
+    CPABUILDContentLocker.removeElByID("CPABUILD_MODAL_CONTAINER");
+/*    if(!currentCSSEl){
+        addCSSLink();
+    }
+    else if(currentCSSEl.dataset.it!=it_id){
+        {
+            CPABUILDContentLocker.removeElByID(specificCSSID);
+            addCSSLink();
+        }
+    }*/
+
+/*    function addCSSLink(){
+        var l= document.createElement("link");
+        l.setAttribute("data-it",it_id);
+        l.rel="stylesheet";
+        l.id=specificCSSID;
+        l.href=CPABUILDContentLocker.prefix+"templates.cpabuild.com"+css;
+        document.getElementsByTagName("head")[0].appendChild(l);
+        var currentCSSEl=document.getElementById(specificCSSID);
+    }*/
+
+
+//HTML
+    CPABUILDContentLocker.removeElByID("CPABUILD_MODAL_CONTAINER");
+    var d=document.createElement("div");
+    d.style="display:none;";
+    d.id="CPABUILD_MODAL_CONTAINER";
+    d.innerHTML=html;
+    document.getElementsByTagName("body")[0].appendChild(d);
+    CPABUILDContentLocker.defaultSettings=defaultSettings;
+    CPABUILDContentLocker.userSettings=userSettings;
+    CPABUILDContentLocker.onVarsChange();
+}
+})();
